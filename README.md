@@ -77,5 +77,5 @@ Early and moving fast. The source code is not public yet.
 
 ## License
 
-Free for noncommercial use under the PolyForm Noncommercial License 1.0.0 (`LICENSE.md` in the download). For any
-commercial use, write to [info@nexfabri.com](mailto:info@nexfabri.com).
+Free for noncommercial use under the PolyForm Noncommercial License 1.0.0 (`LICENSE.md` in the download). Contact
+[@gseregni](https://github.com/gseregni).
